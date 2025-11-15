@@ -1,0 +1,30 @@
+{
+  "name": "satomi",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "satomi",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "watch": "tsc --watch",
+    "test": "vitest run --exclude='**/*.integration.test.ts'",
+    "test:watch": "vitest --exclude='**/*.integration.test.ts'",
+    "test:integration": "vitest run",
+    "test:integration:update": "vitest run --update",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitest/ui": "^4.0.9",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.9"
+  },
+  "author": "",
+  "license": "MIT"
+}
